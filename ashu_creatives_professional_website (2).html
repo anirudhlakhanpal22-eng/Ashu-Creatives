@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ashu Creatives - premium online printing, stationery, invitations and packaging.">
+<title>Ashu Creatives | Print. Create. Deliver.</title>
+<style>
+:root{--navy:#142b45;--navy2:#203d5b;--gold:#c5a46d;--ivory:#f7f5f0;--white:#fff;--ink:#243447;--muted:#6b7785;--line:#e5e1d8;--pale:#edf1f4;--green:#287a58;--shadow:0 18px 50px #142b4512}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--white);color:var(--ink);font:15px/1.6 Inter,Arial,sans-serif}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+.topbar{background:var(--navy);color:#e8edf2;font-size:12px;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:50;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;color:var(--navy);font-weight:800;font-size:21px;letter-spacing:.2px}.brand-mark{width:43px;height:43px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-size:20px;border:1px solid #c5a46d66}.brand small{display:block;font-size:9px;letter-spacing:2.1px;color:var(--muted);font-weight:700}
+.navlinks{display:flex;gap:20px;align-items:center;font-size:13px;font-weight:700;color:#455468}.navlinks a:hover{color:var(--gold)}.nav-actions{display:flex;align-items:center;gap:9px}.iconbtn,.menu{border:1px solid var(--line);background:white;border-radius:9px;padding:9px 12px;cursor:pointer;color:var(--navy)}.menu{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:white;border:1px solid var(--navy);padding:11px 17px;border-radius:8px;font-weight:700;font-size:13px;cursor:pointer;transition:.2s}.btn:hover{background:var(--navy2);transform:translateY(-1px)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#17283a}.btn.outline{background:transparent;color:var(--navy);border-color:#cbd2d9}.btn.small{padding:8px 12px;font-size:12px}
+.hero{background:var(--ivory);padding:76px 0 68px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:55px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:2.2px;color:#9a7844;font-size:11px;font-weight:800}.hero h1{font:500 clamp(43px,5.6vw,70px)/1.03 Georgia,serif;color:var(--navy);letter-spacing:-1.8px;margin:17px 0}.hero h1 em{font-style:italic;color:#a88958}.lead{font-size:17px;color:#5f6c79;max-width:570px}.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.trust{display:flex;gap:18px;flex-wrap:wrap;color:#667382;font-size:12px;font-weight:700}.hero-visual{background:var(--navy);border-radius:22px;padding:25px;min-height:390px;position:relative;box-shadow:var(--shadow)}.visual-label{color:#d9c49f;letter-spacing:2px;font-size:10px;font-weight:800}.mockup{background:#fffdf8;color:var(--navy);border-radius:5px;padding:28px;max-width:400px;margin:20px auto;min-height:280px;box-shadow:0 20px 35px #0003;transform:rotate(-2deg)}.mockup .rule{height:3px;background:var(--gold);width:55px;margin-bottom:25px}.mockup h3{font:28px Georgia,serif;margin:0 0 8px}.mockup p{font-size:12px;color:#6d7883}.mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}.mock-grid div{background:#f0ece3;padding:15px 10px;min-height:65px;font-size:10px;font-weight:800;letter-spacing:1px}
+section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 36px}.section-head h2,.section-title{font:500 clamp(30px,4vw,43px)/1.15 Georgia,serif;color:var(--navy);margin:10px 0}.section-head p{color:var(--muted);margin:0}.soft{background:var(--ivory)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.22s}.product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.product-art{height:155px;background:linear-gradient(135deg,#ece7dc,#f8f6f0);display:grid;place-items:center;color:var(--navy);font:italic 25px Georgia,serif;position:relative}.product-art:after{content:"ASHU CREATIVES";position:absolute;bottom:13px;right:15px;font:8px Arial;letter-spacing:2px;color:#8b795b}.product-body{padding:18px}.product-body h3{margin:0 0 5px;color:var(--navy);font-size:17px}.product-body p{margin:0 0 14px;color:var(--muted);font-size:13px}.product-actions{display:flex;gap:8px;flex-wrap:wrap}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.feature-list{display:grid;gap:17px;margin-top:22px}.feature{display:flex;gap:13px}.check{width:27px;height:27px;border-radius:50%;background:#eee7d9;color:#8e6d3b;display:grid;place-items:center;flex:none;font-weight:900}.feature b{color:var(--navy)}.feature span{display:block;color:var(--muted);font-size:13px}.panel{background:var(--navy);color:white;padding:30px;border-radius:17px}.panel h3{font:28px Georgia,serif;margin:7px 0 12px}.panel p{color:#d0d9e2}.panel .eyebrow{color:#d8bd8c}
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tool-card{border:1px solid var(--line);border-radius:13px;padding:19px;background:white}.tool-card .symbol{font-size:25px;color:#9b7c4c}.tool-card h3{font-size:15px;color:var(--navy);margin:8px 0 4px}.tool-card p{font-size:12px;color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{padding:20px;border:1px solid var(--line);border-radius:12px}.step b{color:#a1814e;font-size:11px;letter-spacing:1px}.step h3{font-size:16px;color:var(--navy);margin:8px 0}.step p{font-size:12px;color:var(--muted);margin:0}
+.boxed{border:1px solid var(--line);border-radius:16px;padding:26px;background:white;box-shadow:var(--shadow)}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}.field{margin-bottom:13px}.field label{display:block;font-size:12px;font-weight:800;color:#526174;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid #d9dfe4;border-radius:8px;padding:11px 12px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #c5a46d20}.field textarea{min-height:90px;resize:vertical}.hint{font-size:11px;color:var(--muted)}.preview{min-height:250px;border-radius:12px;background:var(--ivory);border:1px dashed #c8b58f;padding:22px;display:grid;place-items:center;overflow:hidden}.business-card{background:#fff;width:min(100%,350px);min-height:190px;padding:25px;box-shadow:0 10px 30px #142b451c;display:flex;flex-direction:column;justify-content:space-between;border-left:6px solid var(--gold)}.business-card h3{font:27px Georgia,serif;color:var(--navy);margin:0}.business-card p{font-size:12px;color:#667382;margin:4px 0}.business-card .preview-tag{font-size:9px;letter-spacing:2px;color:#9a7844;font-weight:800}
+.status-line{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.status-step{padding:8px 10px;border-radius:7px;background:#eef1f3;color:#687686;font-size:11px;font-weight:700}.status-step.active{background:#e9f1eb;color:var(--green)}
+.quote-section{background:var(--navy);color:white}.quote-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:30px;align-items:start}.quote-section h2{font:38px Georgia,serif;margin:10px 0}.quote-section p{color:#d2dce5}.quote-form{background:white;color:var(--ink);padding:23px;border-radius:14px}.quote-form .field{margin-bottom:12px}.quote-form .field label{color:#526174}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.review{border:1px solid var(--line);border-radius:12px;padding:19px}.stars{color:#b48d4e;letter-spacing:2px}.review p{font-size:13px;color:var(--muted)}.review b{font-size:13px;color:var(--navy)}
+.faq{max-width:800px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:16px 3px}.faq summary{cursor:pointer;font-weight:800;color:var(--navy)}.faq details p{color:var(--muted);font-size:13px}
+footer{background:#0d2034;color:#dce4eb;padding:45px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}.footer-grid p,.footer-grid a{font-size:13px;color:#b5c1cc}.footer-grid h4{color:#fff;margin:0 0 10px}.copyright{border-top:1px solid #344658;margin-top:25px;padding-top:16px;color:#a9b7c4;font-size:11px}
+.modal{display:none;position:fixed;inset:0;background:#0b1b2dcc;z-index:100;padding:20px;overflow:auto}.modal.show{display:grid;place-items:center}.modal-card{background:white;border-radius:15px;padding:25px;width:min(780px,100%);max-height:90vh;overflow:auto;position:relative}.close{position:absolute;right:14px;top:10px;border:0;background:#eee;border-radius:8px;padding:6px 10px;cursor:pointer}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:10px}th{color:var(--navy);background:var(--ivory)}
+.notice{padding:11px 13px;border-radius:8px;background:#f4f1e9;color:#655333;font-size:12px;margin:10px 0}.hidden{display:none!important}.right{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}.mobile-only{display:none}
+@media(max-width:900px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.hero-grid,.feature-grid,.quote-layout{grid-template-columns:1fr}.tool-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.hero{padding:48px 0}.hero-grid{gap:28px}.hero-visual{min-height:300px;padding:15px}.mockup{padding:20px}.grid,.steps,.reviews,.footer-grid,.two-col{grid-template-columns:1fr}.tool-grid{grid-template-columns:1fr 1fr}section{padding:54px 0}.nav-actions .btn{display:none}.brand{font-size:18px}.hero h1{font-size:46px}.quote-section h2{font-size:31px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>PREMIUM PRINTING · CUSTOM DESIGN · BRANDING</span><span>New Delhi, India · Enquiries across India</span></div></div>
+<header><nav class="wrap">
+<a class="brand" href="#home"><span class="brand-mark">AC</span><span>Ashu Creatives<small>PRINT · CREATE · DELIVER</small></span></a>
+<button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+<div class="navlinks" id="navLinks"><a href="#home">Home</a><a href="#products">Products</a><a href="#customize">Custom Design</a><a href="#tracking">Track Order</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<div class="nav-actions"><button class="iconbtn" onclick="openModal('accountModal')">My Account</button><button class="btn gold" onclick="document.querySelector('#quote').scrollIntoView()">Get a Quote</button></div>
+</nav></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Your complete printing partner</div><h1>Your Vision.<br><em>Our Print.</em><br>Your Identity.</h1>
+<p class="lead">Thoughtful printing for businesses, celebrations and creative ideas. Explore custom stationery, invitations, marketing materials and packaging — all in one place.</p>
+<div class="hero-cta"><a class="btn gold" href="#products">Explore Products →</a><a class="btn outline" href="#quote">Request a Quote</a></div>
+<div class="trust"><span>✓ Retail & Bulk Enquiries</span><span>✓ Custom Print Solutions</span><span>✓ Artwork Proofing</span></div></div>
+<div class="hero-visual"><div class="visual-label">DESIGNED TO MAKE AN IMPRESSION</div><div class="mockup"><div class="rule"></div><h3>Make your<br>brand memorable.</h3><p>Beautifully considered print for every idea.</p><div class="mock-grid"><div>BUSINESS<br>STATIONERY</div><div>WEDDING<br>INVITATIONS</div><div>PRODUCT<br>PACKAGING</div><div>MARKETING<br>PRINT</div></div></div></div>
+</div></section>
+
+<section id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">Our catalogue</div><h2>Print solutions for every idea</h2><p>Browse popular categories. Select a product to start a custom enquiry.</p></div>
+<div class="grid" id="productGrid">
+<article class="product"><div class="product-art">Business Cards</div><div class="product-body"><h3>Business Stationery</h3><p>Visiting cards, letterheads, envelopes, folders and office stationery.</p><div class="product-actions"><button class="btn small" onclick="chooseProduct('Business stationery')">Get a Quote</button><button class="btn small outline" onclick="openCustomizer('Business Card')">Customize</button></div></div></article>
+<article class="product"><div class="product-art">A Special Invitation</div><div class="product-body"><h3>Wedding & Invitations</h3><p>Wedding cards, invitation sets, inserts and event stationery.</p><div class="product-actions"><button class="btn small" onclick="chooseProduct('Wedding invitations')">Get a Quote</button><button class="btn small outline" onclick="openCustomizer('Invitation')">Customize</button></div></div></article>
+<article class="product"><div class="product-art">Tell Your Story</div><div class="product-body"><h3>Marketing Print</h3><p>Flyers, pamphlets, brochures, posters and promotional materials.</p><div class="product-actions"><button class="btn small" onclick="chooseProduct('Marketing print')">Get a Quote</button></div></div></article>
+<article class="product"><div class="product-art">Made for Your Product</div><div class="product-body"><h3>Packaging & Labels</h3><p>Printed boxes, product labels, stickers and branded inserts.</p><div class="product-actions"><button class="btn small" onclick="chooseProduct('Packaging and labels')">Get a Quote</button></div></div></article>
+<article class="product"><div class="product-art">Ideas in Print</div><div class="product-body"><h3>Books & Publications</h3><p>Books, magazines, directories and product catalogues.</p><div class="product-actions"><button class="btn small" onclick="chooseProduct('Books and publications')">Get a Quote</button></div></div></article>
+<article class="product"><div class="product-art">Made Just for You</div><div class="product-body"><h3>Custom Printing</h3><p>Certificates, menus, business forms and special-format jobs.</p><div class="product-actions"><button class="btn small" onclick="chooseProduct('Custom printing')">Get a Quote</button></div></div></article>
+</div></div></section>
+
+<section class="soft" id="about"><div class="wrap feature-grid"><div><div class="eyebrow">The Ashu Creatives difference</div><h2 class="section-title">A thoughtful print partner, from first idea to final delivery.</h2><p class="muted">Ashu Creatives brings printing and branding requirements together. Whether you are an individual, a growing business or a bulk buyer, share your brief and get a quotation based on your specifications.</p>
+<div class="feature-list"><div class="feature"><div class="check">✓</div><div><b>Retail and wholesale enquiries</b><span>Options for small runs and bulk requirements.</span></div></div><div class="feature"><div class="check">✓</div><div><b>Custom specifications</b><span>Discuss size, paper, GSM, colour and finishing.</span></div></div><div class="feature"><div class="check">✓</div><div><b>Artwork proof approval</b><span>Review the design before production begins.</span></div></div><div class="feature"><div class="check">✓</div><div><b>Delivery coordination</b><span>Shipping options and timelines confirmed per order.</span></div></div></div></div>
+<div class="panel"><div class="eyebrow">Your vision. Our print.</div><h3>Make every detail count.</h3><p>From a single creative idea to a large business print requirement, let’s find the right print solution together.</p><a class="btn gold" href="#quote">Start Your Enquiry</a></div></div></section>
+
+<section id="customize"><div class="wrap"><div class="section-head"><div class="eyebrow">Interactive design studio</div><h2>Customize a simple print preview</h2><p>Try your wording, font and brand colour. This is a front-end preview, not a print-ready design editor.</p></div>
+<div class="two-col"><div class="boxed">
+<div class="field"><label for="designType">Product type</label><select id="designType" onchange="updatePreview()"><option>Business Card</option><option>Invitation</option></select></div>
+<div class="field"><label for="designName">Main text</label><input id="designName" value="Your Name" oninput="updatePreview()"></div>
+<div class="field"><label for="designSub">Subtitle / business name</label><input id="designSub" value="Creative Director" oninput="updatePreview()"></div>
+<div class="two-col"><div class="field"><label for="designColor">Accent colour</label><input id="designColor" type="color" value="#c5a46d" oninput="updatePreview()"></div><div class="field"><label for="designFont">Font style</label><select id="designFont" onchange="updatePreview()"><option value="Georgia">Elegant serif</option><option value="Arial">Modern sans</option><option value="cursive">Script style</option></select></div></div>
+<button class="btn" onclick="downloadPreview()">Download Preview</button>
+<p class="hint">Preview download is a simple image mockup. Final artwork should be checked for print dimensions, bleed and colour requirements.</p>
+</div>
+<div class="preview"><div class="business-card" id="businessCard"><div class="preview-tag">ASHU CREATIVES · DESIGN PREVIEW</div><div><h3 id="previewName">Your Name</h3><p id="previewSub">Creative Director</p></div><div style="font-size:10px;color:#7a8490">Your Vision. Our Print. Your Identity.</div></div></div>
+</div></div></section>
+
+<section class="soft" id="tracking"><div class="wrap"><div class="section-head"><div class="eyebrow">Order updates</div><h2>Track your order</h2><p>Enter your order ID to view a sample order timeline. Live tracking requires a connected order database.</p></div>
+<div class="boxed" style="max-width:720px;margin:auto"><div class="two-col"><div class="field"><label for="trackId">Order ID</label><input id="trackId" placeholder="Try AC1001"></div><div style="display:flex;align-items:end;padding-bottom:13px"><button class="btn" style="width:100%" onclick="trackOrder()">Check Status</button></div></div><div id="trackingResult" class="notice">Demo order: AC1001. Use this ID to preview the tracking interface.</div><div id="trackingSteps" class="status-line"></div></div></div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">More ways to work with us</div><h2>Simple tools for a smoother print journey</h2></div><div class="tool-grid">
+<div class="tool-card"><div class="symbol">⇧</div><h3>Artwork Upload</h3><p>Attach a PDF or image to your quotation enquiry.</p></div><div class="tool-card"><div class="symbol">▤</div><h3>Customer Account</h3><p>Access a prototype account area and demo order list.</p></div><div class="tool-card"><div class="symbol">₹</div><h3>Online Checkout</h3><p>Checkout preview ready for payment provider integration.</p></div><div class="tool-card"><div class="symbol">✦</div><h3>Customer Reviews</h3><p>Read and submit local demo feedback.</p></div>
+</div></div></section>
+
+<section id="reviews" class="soft"><div class="wrap"><div class="section-head"><div class="eyebrow">Customer feedback</div><h2>Reviews & experiences</h2><p>Demo review area. Publish genuine customer reviews only, with permission.</p></div>
+<div class="reviews" id="reviewList"><div class="review"><div class="stars">★★★★★</div><p>“The enquiry process was clear and easy to understand.”</p><b>Website demo visitor</b></div><div class="review"><div class="stars">★★★★★</div><p>“I could share the product details needed for a quotation.”</p><b>Website demo visitor</b></div><div class="review"><div class="stars">★★★★★</div><p>“A simple way to explore printing categories.”</p><b>Website demo visitor</b></div></div>
+<div class="boxed" style="max-width:700px;margin:24px auto 0"><h3 style="margin-top:0;color:var(--navy)">Leave feedback</h3><div class="two-col"><div class="field"><label for="reviewName">Your name</label><input id="reviewName" placeholder="Name"></div><div class="field"><label for="reviewRating">Rating</label><select id="reviewRating"><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></div></div><div class="field"><label for="reviewText">Your feedback</label><textarea id="reviewText" placeholder="Write your feedback..."></textarea></div><button class="btn" onclick="addReview()">Submit Demo Review</button><p class="hint">Reviews are stored only in this browser in this prototype.</p></div></div></section>
+
+<section class="quote-section" id="quote"><div class="wrap quote-layout"><div><div class="eyebrow" style="color:#d9c49f">Let's create something memorable</div><h2>Request a custom print quotation.</h2><p>Tell us what you need, your quantity and preferred specifications. We’ll use the details to prepare an enquiry.</p><p class="hint" style="color:#c7d1da">The demo form saves enquiries in this browser and opens an email draft when an email is configured. It does not send or store data on a business server.</p></div>
+<form class="quote-form" id="quoteForm">
+<div class="two-col"><div class="field"><label for="qName">Full name *</label><input id="qName" required placeholder="Your name"></div><div class="field"><label for="qPhone">Phone / WhatsApp *</label><input id="qPhone" required type="tel" placeholder="+91"></div></div>
+<div class="two-col"><div class="field"><label for="qEmail">Email</label><input id="qEmail" type="email" placeholder="you@example.com"></div><div class="field"><label for="qType">Customer type</label><select id="qType"><option>Retail</option><option>Wholesale / Bulk</option><option>Business / Institution</option><option>Agency / Reseller</option></select></div></div>
+<div class="two-col"><div class="field"><label for="qProduct">Product *</label><select id="qProduct" required><option value="">Choose product</option><option>Business stationery</option><option>Wedding invitations</option><option>Marketing print</option><option>Packaging and labels</option><option>Books and publications</option><option>Custom printing</option></select></div><div class="field"><label for="qQty">Approx. quantity</label><input id="qQty" placeholder="e.g. 500 pieces"></div></div>
+<div class="two-col"><div class="field"><label for="qCity">Delivery city / PIN</label><input id="qCity" placeholder="City, state or PIN"></div><div class="field"><label for="qDeadline">Required date</label><input id="qDeadline" type="date"></div></div>
+<div class="field"><label for="qSpecs">Specifications</label><textarea id="qSpecs" placeholder="Size, paper, GSM, colour, finish, artwork details..."></textarea></div>
+<div class="field"><label for="qFile">Artwork file (optional)</label><input id="qFile" type="file" accept=".pdf,.png,.jpg,.jpeg,.svg"></div>
+<button class="btn gold" type="submit" style="width:100%">Submit Enquiry →</button><div id="quoteMessage" class="hint" role="status"></div>
+</form></div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">We’re here to help</div><h2>Let’s talk about your next print project</h2><p>Replace the sample contact details in the script before publishing.</p></div><div class="two-col">
+<div class="boxed"><h3 style="color:var(--navy);margin-top:0">Ashu Creatives</h3><p class="muted">Your Vision. Our Print. Your Identity.</p><p>📍 New Delhi, India</p><p>☎ <span id="contactPhone">Add business phone</span></p><p>✉ <span id="contactEmail">Add business email</span></p><a class="btn" id="contactWhatsApp" href="#quote">Chat on WhatsApp</a></div>
+<div class="boxed"><h3 style="color:var(--navy);margin-top:0">Frequently asked questions</h3><div class="faq"><details><summary>Do you accept bulk orders?</summary><p>Yes, bulk and wholesale enquiries can be submitted for a product-specific quotation.</p></details><details><summary>Can I upload my own design?</summary><p>You can select an artwork file in the enquiry form. This prototype does not transmit the file; a secure upload backend is needed.</p></details><details><summary>Do you deliver across India?</summary><p>Enquiries from across India are welcome. Delivery options and charges must be confirmed for each order.</p></details><details><summary>Can I pay online?</summary><p>The checkout experience needs a payment gateway integration before real payments can be accepted.</p></details></div></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="footer-grid"><div><a class="brand" href="#home" style="color:white"><span class="brand-mark">AC</span><span>Ashu Creatives<small style="color:#b8c3ce">PRINT · CREATE · DELIVER</small></span></a><p>Your Vision. Our Print. Your Identity.</p><p>Printing and branding enquiries for individuals, businesses and bulk buyers.</p></div><div><h4>Explore</h4><p><a href="#products">Products</a></p><p><a href="#customize">Custom Design</a></p><p><a href="#tracking">Track Order</a></p></div><div><h4>Customer care</h4><p><a href="#quote">Get a Quote</a></p><p><a href="#reviews">Reviews</a></p><p><a href="#contact">Contact Us</a></p><p><a href="#" onclick="openModal('adminModal');return false">Admin demo</a></p></div></div><div class="copyright">© <span id="year"></span> Ashu Creatives. All rights reserved. Website prototype — connect backend services before accepting real orders or payments.</div></div></footer>
+
+<!-- Customer account prototype -->
+<div class="modal" id="accountModal"><div class="modal-card"><button class="close" onclick="closeModal('accountModal')">✕</button><div class="eyebrow">Customer area</div><h2 class="section-title">My Account</h2><p class="muted">Demo account panel. Real login requires secure authentication and a backend.</p><div class="two-col"><div class="field"><label>Email address</label><input type="email" id="accountEmail" placeholder="you@example.com"></div><div class="field"><label>Order ID</label><input id="accountOrder" placeholder="AC1001"></div></div><button class="btn" onclick="accountLookup()">View Demo Account</button><div id="accountResult" class="notice">Use demo order ID AC1001 to preview the account area.</div><div class="right"><button class="btn outline" onclick="closeModal('accountModal')">Close</button></div></div></div>
+
+<!-- Admin demo -->
+<div class="modal" id="adminModal"><div class="modal-card"><button class="close" onclick="closeModal('adminModal')">✕</button><div class="eyebrow">Local prototype only</div><h2 class="section-title">Admin Dashboard</h2><div class="notice">This demo dashboard reads enquiries saved in this browser only. It is not password-protected and must not be used for real customer data.</div><div class="tool-grid" style="grid-template-columns:repeat(3,1fr)"><div class="tool-card"><div class="symbol" id="adminEnquiryCount">0</div><h3>Enquiries</h3></div><div class="tool-card"><div class="symbol">1</div><h3>Demo Orders</h3></div><div class="tool-card"><div class="symbol">—</div><h3>Payments</h3></div></div><h3 style="color:var(--navy)">Recent enquiries</h3><div class="table-wrap"><table><thead><tr><th>Name</th><th>Product</th><th>Quantity</th><th>Contact</th></tr></thead><tbody id="adminRows"><tr><td colspan="4">No local enquiries yet.</td></tr></tbody></table></div><div class="right" style="margin-top:18px"><button class="btn outline" onclick="closeModal('adminModal')">Close</button></div></div></div>
+
+<script>
+// CONTACT SETTINGS: replace these values before publishing.
+const BUSINESS_EMAIL = "YOUR_BUSINESS_EMAIL_HERE";
+const BUSINESS_PHONE = "Add business phone";
+const WHATSAPP_NUMBER = "91XXXXXXXXXX"; // country code + number, digits only
+
+const $ = id => document.getElementById(id);
+$("year").textContent = new Date().getFullYear();
+$("contactPhone").textContent = BUSINESS_PHONE;
+$("contactEmail").textContent = BUSINESS_EMAIL;
+$("menuBtn").addEventListener("click", () => $("navLinks").classList.toggle("open"));
+$("navLinks").querySelectorAll("a").forEach(a => a.addEventListener("click", () => $("navLinks").classList.remove("open")));
+if (/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
+  $("contactWhatsApp").href = "https://wa.me/" + WHATSAPP_NUMBER;
+} else {
+  $("contactWhatsApp").href = "#quote";
+}
+function openModal(id){$(id).classList.add("show")}
+function closeModal(id){$(id).classList.remove("show")}
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("show")}));
+function chooseProduct(name){$("qProduct").value=name;document.querySelector("#quote").scrollIntoView({behavior:"smooth"})}
+function openCustomizer(type){$("designType").value=type;$("customize").scrollIntoView({behavior:"smooth"});updatePreview()}
+function updatePreview(){
+  const name=$("designName").value||"Your Name", sub=$("designSub").value||"";
+  $("previewName").textContent=name;$("previewSub").textContent=sub;
+  $("businessCard").style.borderLeftColor=$("designColor").value;
+  $("previewName").style.fontFamily=$("designFont").value;
+  if($("designType").value==="Invitation"){$("previewName").style.fontSize="24px";$("previewSub").textContent="You are cordially invited · "+sub}
+  else $("previewName").style.fontSize="27px";
+}
+function downloadPreview(){
+  const c=document.createElement("canvas");c.width=1000;c.height=560;const x=c.getContext("2d");
+  x.fillStyle="#f7f5f0";x.fillRect(0,0,1000,560);x.fillStyle="#fff";x.fillRect(80,75,840,410);
+  x.fillStyle=$("designColor").value;x.fillRect(80,75,14,410);
+  x.fillStyle="#142b45";x.font="bold 24px Arial";x.fillText("ASHU CREATIVES · DESIGN PREVIEW",125,140);
+  x.font="54px Georgia";x.fillText($("designName").value||"Your Name",125,285);
+  x.font="28px Arial";x.fillStyle="#687686";x.fillText($("designSub").value||"",125,340);
+  x.font="18px Arial";x.fillText("Your Vision. Our Print. Your Identity.",125,430);
+  const a=document.createElement("a");a.download="ashu-creatives-design-preview.png";a.href=c.toDataURL("image/png");a.click();
+}
+function trackOrder(){
+  const id=$("trackId").value.trim().toUpperCase();
+  if(id!=="AC1001"){$("trackingResult").textContent="No demo order found for "+(id||"that ID")+". Live order lookup requires a connected order system.";$("trackingSteps").innerHTML="";return}
+  $("trackingResult").textContent="Demo order AC1001 · Business cards · Status: In Production (sample data)";
+  const steps=["Enquiry","Confirmed","Printing","Dispatched","Delivered"];
+  $("trackingSteps").innerHTML=steps.map((s,i)=>`<span class="status-step ${i<=2?"active":""}">${i+1}. ${s}</span>`).join("");
+}
+function accountLookup(){
+  const id=$("accountOrder").value.trim().toUpperCase();
+  $("accountResult").textContent=id==="AC1001"?"Demo account: Order AC1001 · Business cards · In Production. This is sample information.":"No matching demo order. Try AC1001.";
+}
+function getEnquiries(){try{return JSON.parse(localStorage.getItem("ashuEnquiries")||"[]")}catch(e){return []}}
+$("quoteForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  const file=$("qFile").files[0];
+  const enquiry={name:$("qName").value,phone:$("qPhone").value,email:$("qEmail").value,type:$("qType").value,product:$("qProduct").value,quantity:$("qQty").value,city:$("qCity").value,deadline:$("qDeadline").value,specs:$("qSpecs").value,fileName:file?file.name:"",created:new Date().toLocaleString()};
+  const all=getEnquiries();all.push(enquiry);localStorage.setItem("ashuEnquiries",JSON.stringify(all));
+  $("quoteMessage").textContent="Enquiry saved in this browser prototype. The selected file is not uploaded; attach it manually if you email the enquiry.";
+  if(BUSINESS_EMAIL!=="YOUR_BUSINESS_EMAIL_HERE"&&BUSINESS_EMAIL.includes("@")){
+    const body=Object.entries(enquiry).map(([k,v])=>k+": "+v).join("\n");
+    window.location.href="mailto:"+BUSINESS_EMAIL+"?subject="+encodeURIComponent("Printing enquiry - Ashu Creatives")+"&body="+encodeURIComponent(body);
+  } else {
+    $("quoteMessage").textContent+=" Add your real business email in the CONTACT SETTINGS section to enable email drafts.";
+  }
+  this.reset();
+});
+function refreshAdmin(){
+  const data=getEnquiries();$("adminEnquiryCount").textContent=data.length;
+  $("adminRows").innerHTML=data.length?data.slice().reverse().map(q=>`<tr><td>${escapeHtml(q.name)}</td><td>${escapeHtml(q.product)}</td><td>${escapeHtml(q.quantity)}</td><td>${escapeHtml(q.phone)}</td></tr>`).join(""):'<tr><td colspan="4">No local enquiries yet.</td></tr>';
+}
+function escapeHtml(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("adminModal").addEventListener("click",refreshAdmin);
+function addReview(){
+  const name=$("reviewName").value.trim(),txt=$("reviewText").value.trim(),rating=Number($("reviewRating").value);
+  if(!name||!txt){alert("Please enter your name and feedback.");return}
+  const reviews=JSON.parse(localStorage.getItem("ashuReviews")||"[]");reviews.push({name,txt,rating});localStorage.setItem("ashuReviews",JSON.stringify(reviews));renderReviews();$("reviewName").value="";$("reviewText").value="";
+}
+function renderReviews(){
+  const defaults=[{name:"Website demo visitor",txt:"The enquiry process was clear and easy to understand.",rating:5},{name:"Website demo visitor",txt:"I could share the product details needed for a quotation.",rating:5},{name:"Website demo visitor",txt:"A simple way to explore printing categories.",rating:5}];
+  const saved=JSON.parse(localStorage.getItem("ashuReviews")||"[]");
+  $("reviewList").innerHTML=defaults.concat(saved).map(r=>`<div class="review"><div class="stars">${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)}</div><p>“${escapeHtml(r.txt)}”</p><b>${escapeHtml(r.name)}</b></div>`).join("");
+}
+updatePreview();renderReviews();refreshAdmin();
+</script>
+</body>
+</html>
